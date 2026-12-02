@@ -4,9 +4,6 @@
  "installCommand": "npm install --no-audit",
  "buildCommand": "VITE_PUBLIC_BUILD=1 vite build && node tools/generate-localized-pages.mjs && node tools/strip-nc-assets.mjs",
  "outputDirectory": "dist",
- "git": {
-  "deploymentEnabled": false
- },
  "regions": [
   "sfo1"
  ],
